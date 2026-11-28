@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#D38B2E"
+backgroundColor = "#F4EFE3"
+secondaryBackgroundColor = "#FFFDF7"
+textColor = "#101820"
+font = "serif"
+
+[theme.sidebar]
+primaryColor = "#D38B2E"
+backgroundColor = "#101820"
+secondaryBackgroundColor = "#1C2832"
+textColor = "#F4EFE3"
+font = "serif"
+
+[browser]
+gatherUsageStats = false

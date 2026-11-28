@@ -1,0 +1,16 @@
+text,label
+"The landlord may enter the premises at any time without prior notice for inspection.",unilateral_termination
+"The platform may suspend or block your UPI account at its sole discretion without prior notice.",unilateral_termination
+"We reserve the right to revise the lending policy at any time without prior notice by posting it on the app.",unilateral_amendment
+"Your continued use of the service after any change shall be deemed acceptance of the revised terms.",unilateral_amendment
+"Any dispute shall be resolved by binding arbitration in Bengaluru rather than in court.",forced_arbitration
+"The agreement shall be governed by the laws of the State of Maharashtra and the courts located in Mumbai shall have exclusive jurisdiction.",forced_arbitration
+"You grant the lender an irrevocable perpetual license to use your uploaded bank statements for any purpose.",data_ownership
+"We may share your personal data with our lending partners and advertisers without prior consent.",data_ownership
+"In no event shall the fintech company be liable for any loss arising from a failed transaction.",liability_penalty
+"A non-refundable processing fee shall be charged even if the loan application is rejected.",liability_penalty
+"The security deposit shall be forfeited if the tenant vacates before the lock-in period ends.",liability_penalty
+"The internship shall automatically renew for successive six-month periods unless the intern gives thirty days notice.",liability_penalty
+"The tenant shall pay rent on or before the fifth day of every calendar month.",safe
+"The company shall provide the intern with a monthly stipend on the last working day of each month.",safe
+"We welcome feedback about the service and may respond at our convenience.",safe

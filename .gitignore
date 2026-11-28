@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+artifacts/*.joblib
+artifacts/legal_bert/
+artifacts/baseline_metrics.json
+artifacts/legal_bert_metrics.json
+artifacts/*.db
+artifacts/feedback.jsonl
+https:*.pdf
+.DS_Store

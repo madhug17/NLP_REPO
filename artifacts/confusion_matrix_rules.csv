@@ -1,0 +1,7 @@
+actual/predicted,unilateral_termination,unilateral_amendment,forced_arbitration,data_ownership,liability_penalty,safe
+unilateral_termination,1,0,0,0,0,1
+unilateral_amendment,0,2,0,0,0,0
+forced_arbitration,0,0,2,0,0,0
+data_ownership,0,0,0,2,0,0
+liability_penalty,0,0,0,0,3,1
+safe,0,0,0,0,0,3
